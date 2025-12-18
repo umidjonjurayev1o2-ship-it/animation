@@ -1,0 +1,67 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+body{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.bg{
+    animation-name: ozgar;
+    animation-iteration-count: infinite;
+    animation-duration: 4s;
+    animation-timing-function: linear;
+    animation-direction: alternate;
+    height: 300px;
+    width: 300px;
+    background-color: rgb(0, 217, 255);
+    
+}
+.box{
+    background-color: red;    
+    width: 40px;
+    height: 40px;
+    /* animation-delay: 0.1s; */
+    /* animation-direction: reverse; */
+
+}
+@keyframes ozgar {
+    /* from {
+        background-color: red;
+        
+    }
+    to {
+        
+        background-color: rgb(255, 0, 0);
+    } */
+    0% {
+        display: flex;
+        justify-content: start;
+        
+        
+        }
+        45% {
+            display: flex;
+            justify-content: end;
+        background-color: rgb(0, 217, 255);
+        /* transform: matrix(90deg); */
+        }
+        70% {
+            display: flex;
+            align-items: end;
+        background-color: rgb(0, 204, 255);
+        /* transform: matrix(120deg); */
+        }
+        85% {
+            display: flex;
+            justify-content: flex-start;
+        }
+        100% {
+            display: flex;
+            align-items: flex-start;
+        }
+}
